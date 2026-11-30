@@ -37,6 +37,17 @@ Folge für den Plan:
 - Optional später: Vienna Performer als Ausgabeziel unterstützen (unser MIDI → deren Plug-in).
 - Qualitätslatte: Vienna Performer anhören und mit unserer Phase 2 vergleichen (A/B, gleiche MIDI-Datei).
 
+## Nachtrag 30.11.: Art Conductor + eigenes System
+Katanas Kernproblem: Keyswitches einspielen kostet zu viel Zeit und reißt aus dem Flow.
+Ziel: frei einspielen → KI setzt Artikulationen danach automatisch.
+- Katana besitzt **Art Conductor** (Babylonwaves) → Phase 1 **zuerst damit testen**:
+  vorhandene Maps für Logic/Cubase einlesen statt eigene Karten von Hand bauen.
+  Spart Phase-1-Arbeit, Regel-Engine (Phase 2) kann sofort getestet werden.
+- Art-Conductor-Daten **nur intern zum Testen**; im verkauften Produkt nicht ohne Erlaubnis mitliefern
+  (Lizenz prüfen bzw. Partnerschaft mit Babylonwaves anfragen).
+- Langfristig **eigenes Kartenformat**: Import aus Art Conductor (beim Kunden, der es besitzt),
+  plus automatische Erkennung über USI/Kontakt-Daten, plus manuelles Nachbessern.
+
 ## Offene Entscheidungen für Katana
 - Produktname, Preis (Vergleich: VSL 9,99 €/Monat)
 - 3 Referenz-Libraries
